@@ -1,0 +1,21 @@
+{
+  "name": "pengajianamtrackeresei2026",
+  "version": "1.0.0",
+  "description": "Peta Minda Interaktif STPM 2026 - Pengajian Am",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "preview": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "stpm",
+    "pengajian-am",
+    "mindmap",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
